@@ -46,7 +46,7 @@ Append-only log of durable editorial, structural, and sourcing decisions. All da
 ---
 
 ## 2026-12-22 (Tuesday, MST) — Pre-Publication Cleanup
-- **Name:** Per the owner's clarification, the project is called Katholikà Archeîa in English on purpose. The parenthetical English gloss "Universal Archives" was removed from the title and intro lines in README.md, START-HERE.md, HOME.md, GROK-BOT-INSTRUCTIONS.md, and docs/Katholika-Archeia-Grok.md.
+- **Name:** Per the owner's clarification, the project is called Katholikà Archeîa in English on purpose. The parenthetical English gloss that translated the Greek name was removed from the title and intro lines in README.md, START-HERE.md, HOME.md, GROK-BOT-INSTRUCTIONS.md, and docs/Katholika-Archeia-Grok.md.
 - **Empty folders restored:** Eight empty collection folders (studies/ in 03-hindu, 07-egyptian, 08-mesopotamian, 09-jewish-mysticism, 11-esoteric-occult, 12-new-thought, 13-modern-metaphysics, and saved/ in 10-greek-roman-philosophy) were missing after 12:09 MST, which made tools/ka_verify.py fail. They were recreated with a `.keep` placeholder (the same convention ANDW uses) so they survive git and zip packaging.
 - **Release files:** Added `.gitignore` (`__pycache__/`, `*.pyc`, `.DS_Store`) and an MIT `LICENSE` matching the other public brain templates, with a note that imported historical texts remain in the public domain or under their stated upstream licenses. Removed `tools/__pycache__/`.
 - **Public scrub:** Replaced local box paths (`/workspace/...`) in README.md, decisions.md, and sources/SOURCES.md with neutral folder or project names, and replaced the owner's first name in the import-pass authorization line with "The owner".
