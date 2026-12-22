@@ -1,0 +1,292 @@
+{
+  "index_type": "english",
+  "searched_full_corpora": [
+    "01-biblical/saved/kjv-1611/king-james-bible-gutenberg-10.txt",
+    "01-biblical/saved/kjv-1611/deuterocanonical-books-gutenberg-124.txt",
+    "03-hindu/saved/bhagavad-gita-arnold-pg2388.txt",
+    "05-taoist-chinese/saved/tao-te-ching-legge-pg216.txt",
+    "06-hermetic/saved/the-kybalion-pg14209.txt",
+    "09-jewish-mysticism/saved/charles-1917/enoch-charles-1917-pg77935.txt",
+    "09-jewish-mysticism/saved/charles-1917/jubilees-charles-1917-sacred-texts.txt",
+    "02-gnostic/saved/pistis-sophia-mead-1921-sacred-texts.txt",
+    "03-hindu/saved/upanishads-muller-sbe01-sacred-texts.txt",
+    "03-hindu/saved/upanishads-muller-sbe15-sacred-texts.txt",
+    "03-hindu/saved/vedas-griffith/rigveda-griffith-sacred-texts.txt",
+    "03-hindu/saved/vedas-griffith/white-yajurveda-griffith-1899-sacred-texts.txt",
+    "03-hindu/saved/vedas-griffith/samaveda-griffith-1895-sacred-texts.txt",
+    "03-hindu/saved/vedas-griffith/atharvaveda-griffith-1895-sacred-texts.txt",
+    "03-hindu/saved/yoga-sutras-johnston-1912-pg2526.txt",
+    "04-buddhist/saved/dhammapada-muller-pg2017.txt",
+    "04-buddhist/saved/heart-sutra-muller-sbe49-sacred-texts.txt",
+    "04-buddhist/saved/diamond-sutra-gemmell-pg64623.txt",
+    "05-taoist-chinese/saved/zhuangzi-legge-sbe39-40-sacred-texts.txt",
+    "05-taoist-chinese/saved/liezi-lionel-giles-1912-sacred-texts.txt",
+    "06-hermetic/saved/divine-pymander-everard-1650-westcott-1894-ia-ocr.txt",
+    "06-hermetic/saved/thrice-greatest-hermes-vol3-mead-1906-ia-ocr.txt",
+    "07-egyptian/saved/book-of-the-dead-budge-theban-recension-pg28282.txt",
+    "07-egyptian/saved/pyramid-texts-mercer-1952-vol1-sacred-texts.txt",
+    "08-mesopotamian/saved/gilgamesh-old-babylonian-jastrow-clay-pg11000.txt",
+    "08-mesopotamian/saved/seven-tablets-of-creation-king-1902-sacred-texts.txt",
+    "09-jewish-mysticism/saved/sefer-yetzirah-westcott-1893-wikisource.txt",
+    "11-esoteric-occult/saved/secret-doctrine-vol1-pg54824.txt",
+    "11-esoteric-occult/saved/secret-doctrine-vol2-pg54488.txt",
+    "12-new-thought/saved/atkinson/art-of-logical-thinking-pg41838.txt",
+    "12-new-thought/saved/atkinson/clairvoyance-and-occult-powers-pg12480.txt",
+    "12-new-thought/saved/atkinson/gnani-yoga-pg13407.txt",
+    "12-new-thought/saved/atkinson/hindu-yogi-science-of-breath-pg13402.txt",
+    "12-new-thought/saved/atkinson/human-aura-pg22739.txt",
+    "12-new-thought/saved/atkinson/memory-pg41478.txt",
+    "12-new-thought/saved/atkinson/power-of-concentration-pg1570.txt",
+    "12-new-thought/saved/atkinson/raja-yoga-pg13656.txt",
+    "12-new-thought/saved/atkinson/your-mind-and-how-to-use-it-pg42055.txt",
+    "12-new-thought/saved/wattles/science-of-being-well-pg33917.txt",
+    "12-new-thought/saved/wattles/science-of-getting-rich-pg59844.txt",
+    "12-new-thought/saved/wattles/what-is-truth-pg76483.txt",
+    "12-new-thought/saved/emerson/essays-first-series-pg2944.txt",
+    "12-new-thought/saved/emerson/essays-second-series-pg2945.txt",
+    "12-new-thought/saved/emerson/nature-pg29433.txt"
+  ],
+  "special_editorial_aliases": [
+    {
+      "term": "all existences",
+      "printed_text": "all laws",
+      "source": "Threefold Lotus Sutra (Bunno Kato ed., PDF p. 8, note 3)",
+      "status": "linked-only",
+      "study": "04-buddhist/studies/threefold-lotus-sutra-all-laws-note.md"
+    },
+    {
+      "term": "ten thousand things",
+      "printed_text": "all things",
+      "original": "萬物 (wànwù)",
+      "source": "Tao Te Ching Ch. 1 (James Legge PG #216)",
+      "status": "imported",
+      "study": "05-taoist-chinese/studies/tao-te-ching-ch1-wanwu.md"
+    }
+  ],
+  "aligned_entries": [
+    {
+      "id": "GR-PLATO-ALC1-124B",
+      "collection": "10-greek-roman-philosophy",
+      "work": "Plato, Alcibiades I",
+      "ref": "124b",
+      "chapter": 124,
+      "verse": 2,
+      "english_edition": "W. R. M. Lamb / KA Research Gloss (PD)",
+      "english": "Come, my good friend, trust me and the Delphic inscription: Know thyself.",
+      "has_lacunae": false,
+      "source_file": "10-greek-roman-philosophy/studies/gnothi-sauton-know-thyself.md",
+      "themes": [
+        "Know Thyself",
+        "gnosis",
+        "self-love"
+      ]
+    },
+    {
+      "id": "GR-PLATO-ALC1-130E",
+      "collection": "10-greek-roman-philosophy",
+      "work": "Plato, Alcibiades I",
+      "ref": "130e",
+      "chapter": 130,
+      "verse": 5,
+      "english_edition": "KA Research Gloss (PD)",
+      "english": "Therefore he who bids us know ourselves bids us come to know the soul.",
+      "has_lacunae": false,
+      "source_file": "10-greek-roman-philosophy/studies/gnothi-sauton-know-thyself.md",
+      "themes": [
+        "Know Thyself",
+        "consciousness",
+        "gnosis"
+      ]
+    },
+    {
+      "id": "GR-PLATO-APOL-38A",
+      "collection": "10-greek-roman-philosophy",
+      "work": "Plato, Apology",
+      "ref": "38a",
+      "chapter": 38,
+      "verse": 1,
+      "english_edition": "Benjamin Jowett (Public Domain)",
+      "english": "The unexamined life is not worth living for a human being.",
+      "has_lacunae": false,
+      "source_file": "10-greek-roman-philosophy/studies/gnothi-sauton-know-thyself.md",
+      "themes": [
+        "Know Thyself",
+        "presence",
+        "the observer"
+      ]
+    },
+    {
+      "id": "GR-EPICT-ENCH-1",
+      "collection": "10-greek-roman-philosophy",
+      "work": "Epictetus, Enchiridion",
+      "ref": "1:1",
+      "chapter": 1,
+      "verse": 1,
+      "english_edition": "Elizabeth Carter / George Long (PD)",
+      "english": "Some things are in our control and others are not. Things in our control are opinion, pursuit, desire, aversion, and, in a word, whatever are our own actions. Things not in our control are body, property, reputation, command, and, in one word, whatever are not our own actions.",
+      "has_lacunae": false,
+      "source_file": "10-greek-roman-philosophy/studies/epictetus-enchiridion-greek-english.md",
+      "themes": [
+        "sovereignty",
+        "desire",
+        "attachment",
+        "allowing"
+      ]
+    },
+    {
+      "id": "GR-EPICT-ENCH-5",
+      "collection": "10-greek-roman-philosophy",
+      "work": "Epictetus, Enchiridion",
+      "ref": "5:1",
+      "chapter": 5,
+      "verse": 1,
+      "english_edition": "Elizabeth Carter (PD)",
+      "english": "Men are disturbed not by things, but by the views which they take of things.",
+      "has_lacunae": false,
+      "source_file": "10-greek-roman-philosophy/studies/epictetus-enchiridion-greek-english.md",
+      "themes": [
+        "sovereignty",
+        "the observer",
+        "consciousness"
+      ]
+    },
+    {
+      "id": "GR-MARCUS-MED-4-3",
+      "collection": "10-greek-roman-philosophy",
+      "work": "Marcus Aurelius, Meditations",
+      "ref": "4:3",
+      "chapter": 4,
+      "verse": 3,
+      "english_edition": "George Long (1862, PD)",
+      "english": "Men seek retreats for themselves, houses in the country, sea-shores, and mountains […] For nowhere either with more quiet or more freedom from trouble does a man retire than into his own soul.",
+      "has_lacunae": false,
+      "source_file": "10-greek-roman-philosophy/studies/marcus-aurelius-meditations-greek-english.md",
+      "themes": [
+        "presence",
+        "the Kingdom Within",
+        "sovereignty"
+      ]
+    },
+    {
+      "id": "GR-MARCUS-MED-7-59",
+      "collection": "10-greek-roman-philosophy",
+      "work": "Marcus Aurelius, Meditations",
+      "ref": "7:59",
+      "chapter": 7,
+      "verse": 59,
+      "english_edition": "George Long (1862, PD)",
+      "english": "Look within. Within is the fountain of good, and it will ever bubble up, if thou wilt ever dig.",
+      "has_lacunae": false,
+      "source_file": "10-greek-roman-philosophy/studies/marcus-aurelius-meditations-greek-english.md",
+      "themes": [
+        "the Kingdom Within",
+        "divinity within",
+        "self-love"
+      ]
+    },
+    {
+      "id": "GR-PLOTINUS-ENN-1-6-9",
+      "collection": "10-greek-roman-philosophy",
+      "work": "Plotinus, Enneads",
+      "ref": "1:6",
+      "chapter": 1,
+      "verse": 6,
+      "english_edition": "Stephen MacKenna (PD)",
+      "english": "Withdraw into yourself and look. And if you do not find yourself beautiful yet, act as does the creator of a statue that is to be made beautiful: he cuts away here, he smoothes there […] So you too must cut away all that is excessive, straighten all that is crooked.",
+      "has_lacunae": false,
+      "source_file": "10-greek-roman-philosophy/studies/plotinus-enneads-greek-english.md",
+      "themes": [
+        "Know Thyself",
+        "realization",
+        "nonduality"
+      ]
+    },
+    {
+      "id": "GR-HERM-CH1-1",
+      "collection": "06-hermetic",
+      "work": "Corpus Hermeticum I (Poimandres)",
+      "ref": "1:1",
+      "chapter": 1,
+      "verse": 1,
+      "english_edition": "G. R. S. Mead (1906, PD)",
+      "english": "It chanced once on a time my mind was meditating on the things that are, my thought was raised to a great height […] What wouldst thou hear and see, and what hast thou in mind to learn and know?",
+      "has_lacunae": false,
+      "source_file": "06-hermetic/studies/poimandres-greek-english-alignment.md",
+      "themes": [
+        "gnosis",
+        "consciousness",
+        "the All"
+      ]
+    },
+    {
+      "id": "GR-HERM-CH1-21",
+      "collection": "06-hermetic",
+      "work": "Corpus Hermeticum I (Poimandres)",
+      "ref": "1:21",
+      "chapter": 1,
+      "verse": 21,
+      "english_edition": "G. R. S. Mead (1906, PD)",
+      "english": "Let the man that hath mind in him recognize himself as immortal, and that the cause of death is love [of the body], and let him know all things that are. […] He who hath recognized himself hath entered into the Good that is above all being.",
+      "has_lacunae": false,
+      "source_file": "06-hermetic/studies/poimandres-greek-english-alignment.md",
+      "themes": [
+        "Know Thyself",
+        "gnosis",
+        "divinity within",
+        "realization"
+      ]
+    },
+    {
+      "id": "GR-GMARY-PRYL463",
+      "collection": "02-gnostic",
+      "work": "Gospel of Mary (P.Ryl. 463)",
+      "ref": "17:7",
+      "chapter": 17,
+      "verse": 7,
+      "english_edition": "KA Aligned Research Gloss",
+      "english": "[…] the rest of the cour[se …] of season, time, age [I receive] re[st in silence.] Having said these things, Mariamme fell silent, [since the Savior had spoken up to] this point. Andrew says: 'Broth[ers, what do you think concerning] the things spoken? For I myself do not beli[eve that the Savior] said these things; for it seemed to differ in [mind from his thought …]'",
+      "has_lacunae": true,
+      "source_file": "02-gnostic/studies/gospel-of-mary-greek-fragments.md",
+      "themes": [
+        "gnosis",
+        "divine feminine and masculine",
+        "presence"
+      ]
+    },
+    {
+      "id": "GR-GTHOM-POXY654-3",
+      "collection": "02-gnostic",
+      "work": "Gospel of Thomas (P.Oxy. 654)",
+      "ref": "1:3",
+      "chapter": 1,
+      "verse": 3,
+      "english_edition": "KA Aligned Research Gloss",
+      "english": "Jesus says: 'If those who lead you [say to you, Behold,] the kingdom is in the sky, then [the birds of the sky] will precede you. If they say that it is under the earth, [the fish] of the sea will enter preceding yo[u. And the kingdom of God] is inside you and outside [you. Whoever] knows [himself] will find it.'",
+      "has_lacunae": true,
+      "source_file": "02-gnostic/studies/gospel-of-thomas-oxy-fragments.md",
+      "themes": [
+        "the Kingdom Within",
+        "Know Thyself",
+        "gnosis",
+        "divinity within"
+      ]
+    },
+    {
+      "id": "GR-GTHOM-POXY1-77B",
+      "collection": "02-gnostic",
+      "work": "Gospel of Thomas (P.Oxy. 1)",
+      "ref": "1:77",
+      "chapter": 1,
+      "verse": 77,
+      "english_edition": "KA Aligned Research Gloss",
+      "english": "Lift up the ston[e and there] you will find me; split the wood and I [am there.]",
+      "has_lacunae": true,
+      "source_file": "02-gnostic/studies/gospel-of-thomas-oxy-fragments.md",
+      "themes": [
+        "nonduality",
+        "presence",
+        "the All"
+      ]
+    }
+  ]
+}

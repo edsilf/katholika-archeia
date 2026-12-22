@@ -1,0 +1,152 @@
+{
+  "index_type": "greek_exact_polytonic",
+  "searched_full_corpora": [
+    "01-biblical/saved/septuagint-swete/swete-lxx-greek.txt",
+    "01-biblical/saved/greek-nt-sblgnt/*.txt"
+  ],
+  "aligned_entries": [
+    {
+      "id": "GR-PLATO-ALC1-124B",
+      "collection": "10-greek-roman-philosophy",
+      "work": "Plato, Alcibiades I",
+      "ref": "124b",
+      "manuscript": "Burnet OCT / Stephanus 124b",
+      "greek_edition": "Burnet OCT (Public Domain)",
+      "greek": "Ἀλλ’ ὦ μακάριε, πειθόμενος ἐμοί τε καὶ τῷ ἐν Δελφοῖς γράμματι, γνῶθι σαυτόν.",
+      "has_lacunae": false,
+      "source_file": "10-greek-roman-philosophy/studies/gnothi-sauton-know-thyself.md"
+    },
+    {
+      "id": "GR-PLATO-ALC1-130E",
+      "collection": "10-greek-roman-philosophy",
+      "work": "Plato, Alcibiades I",
+      "ref": "130e",
+      "manuscript": "Burnet OCT / Stephanus 130e",
+      "greek_edition": "Burnet OCT (Public Domain)",
+      "greek": "Ὁ ἄρα κελεύων γνῶναι ἑαυτὸν τὴν ψυχὴν κελεύει γνωρίσαι.",
+      "has_lacunae": false,
+      "source_file": "10-greek-roman-philosophy/studies/gnothi-sauton-know-thyself.md"
+    },
+    {
+      "id": "GR-PLATO-APOL-38A",
+      "collection": "10-greek-roman-philosophy",
+      "work": "Plato, Apology",
+      "ref": "38a",
+      "manuscript": "Burnet OCT / Stephanus 38a",
+      "greek_edition": "Burnet OCT (Public Domain)",
+      "greek": "ὁ δὲ ἀνεξέταστος βίος οὐ βιωτὸς ἀνθρώπῳ.",
+      "has_lacunae": false,
+      "source_file": "10-greek-roman-philosophy/studies/gnothi-sauton-know-thyself.md"
+    },
+    {
+      "id": "GR-EPICT-ENCH-1",
+      "collection": "10-greek-roman-philosophy",
+      "work": "Epictetus, Enchiridion",
+      "ref": "1:1",
+      "manuscript": "Schenkl Teubner (1916)",
+      "greek_edition": "H. Schenkl (Teubner 1916, PD)",
+      "greek": "Τῶν ὄντων τὰ μέν ἐστιν ἐφ’ ἡμῖν, τὰ δὲ οὐκ ἐφ’ ἡμῖν. ἐφ’ ἡμῖν μὲν ὑπόληψις, ὁρμή, ὄρεξις, ἔκκλισις καὶ ἑνὶ λόγῳ ὅσα ἡμέτερα ἔργα· οὐκ ἐφ’ ἡμῖν δὲ τὸ σῶμα, ἡ κτῆσις, δόξαι, ἀρχαὶ καὶ ἑνὶ λόγῳ ὅσα οὐχ ἡμέτερα ἔργα.",
+      "has_lacunae": false,
+      "source_file": "10-greek-roman-philosophy/studies/epictetus-enchiridion-greek-english.md"
+    },
+    {
+      "id": "GR-EPICT-ENCH-5",
+      "collection": "10-greek-roman-philosophy",
+      "work": "Epictetus, Enchiridion",
+      "ref": "5:1",
+      "manuscript": "Schenkl Teubner (1916)",
+      "greek_edition": "H. Schenkl (Teubner 1916, PD)",
+      "greek": "Ταράσσει τοὺς ἀνθρώπους οὐ τὰ πράγματα, ἀλλὰ τὰ περὶ τῶν πραγμάτων δόγματα.",
+      "has_lacunae": false,
+      "source_file": "10-greek-roman-philosophy/studies/epictetus-enchiridion-greek-english.md"
+    },
+    {
+      "id": "GR-MARCUS-MED-4-3",
+      "collection": "10-greek-roman-philosophy",
+      "work": "Marcus Aurelius, Meditations",
+      "ref": "4:3",
+      "manuscript": "Codex Vaticanus Graecus 1950",
+      "greek_edition": "J. H. Leopold (1908, PD)",
+      "greek": "Ἀναχωρήσεις αὑτοῖς ζητοῦσιν ἀγροικίας καὶ αἰγιαλοὺς καὶ ὄρη [...] οὐδαμοῦ γὰρ οὔτε ἡσυχιώτερον οὔτε ἀπραγμονέστερον ἄνθρωπος ἀναχωρεῖ ἢ εἰς τὴν ἑαυτοῦ ψυχήν.",
+      "has_lacunae": false,
+      "source_file": "10-greek-roman-philosophy/studies/marcus-aurelius-meditations-greek-english.md"
+    },
+    {
+      "id": "GR-MARCUS-MED-7-59",
+      "collection": "10-greek-roman-philosophy",
+      "work": "Marcus Aurelius, Meditations",
+      "ref": "7:59",
+      "manuscript": "Codex Vaticanus Graecus 1950",
+      "greek_edition": "J. H. Leopold (1908, PD)",
+      "greek": "Ἔνδον βλέπε· ἔνδον ἡ πηγὴ τοῦ ἀγαθοῦ καὶ ἀεὶ ἀναβλύειν δυναμένη, ἐὰν ἀεὶ σκάπτῃς.",
+      "has_lacunae": false,
+      "source_file": "10-greek-roman-philosophy/studies/marcus-aurelius-meditations-greek-english.md"
+    },
+    {
+      "id": "GR-PLOTINUS-ENN-1-6-9",
+      "collection": "10-greek-roman-philosophy",
+      "work": "Plotinus, Enneads",
+      "ref": "1:6",
+      "manuscript": "Volkmann Teubner (1883)",
+      "greek_edition": "R. Volkmann (PD)",
+      "greek": "Ἄναγε ἐπὶ σαυτὸν καὶ ἴδε· κἂν μήπω σαυτὸν ἴδῃς καλόν, οἷα ποιητὴς ἀγάλματος, ὃ δεῖ καλὸν γενέσθαι, τὸ μὲν ἀφαιρεῖ, τὸ δὲ ἀπέξεσε [...] οὕτω καὶ σὺ ἀφαίρει ὅσα περιττὰ καὶ ἀπεύθυνε ὅσα σκολιά.",
+      "has_lacunae": false,
+      "source_file": "10-greek-roman-philosophy/studies/plotinus-enneads-greek-english.md"
+    },
+    {
+      "id": "GR-HERM-CH1-1",
+      "collection": "06-hermetic",
+      "work": "Corpus Hermeticum I (Poimandres)",
+      "ref": "1:1",
+      "manuscript": "Laurentianus 71.33",
+      "greek_edition": "Corpus Hermeticum I (PD tradition)",
+      "greek": "Ἐννοίας μοί ποτε γενομένης περὶ τῶν ὄντων καὶ μετεωρισθείσης μοι τῆς διανοίας σφόδρα [...] Τί βούλει ἀκοῦσαι καὶ θεάσασθαι, καὶ νοήσας μαθεῖν καὶ γνῶναι;",
+      "has_lacunae": false,
+      "source_file": "06-hermetic/studies/poimandres-greek-english-alignment.md"
+    },
+    {
+      "id": "GR-HERM-CH1-21",
+      "collection": "06-hermetic",
+      "work": "Corpus Hermeticum I (Poimandres)",
+      "ref": "1:21",
+      "manuscript": "Laurentianus 71.33",
+      "greek_edition": "Corpus Hermeticum I (PD tradition)",
+      "greek": "Ἀναγνωρισάτω ὁ ἔννους ἑαυτὸν ὄντα ἀθάνατον, καὶ τὸν αἴτιον τοῦ θανάτου τὸν ἔρωτα, καὶ πάντα τὰ ὄντα. [...] ὁ ἀναγνωρίσας ἑαυτὸν εἰς τὸ περιούσιον ἀγαθὸν ἐχώρηεν.",
+      "has_lacunae": false,
+      "source_file": "06-hermetic/studies/poimandres-greek-english-alignment.md"
+    },
+    {
+      "id": "GR-GMARY-PRYL463",
+      "collection": "02-gnostic",
+      "work": "Gospel of Mary (P.Ryl. 463)",
+      "ref": "17:7",
+      "manuscript": "P.Ryl. 463 recto (3rd c. CE; parallel BG 8502,1 pp. 17.7–19)",
+      "greek_edition": "C. H. Roberts (1938, PD)",
+      "greek": "[...] τὸ λοιπὸν τοῦ δρόμ[ου ...] καιροῦ χρόνου αἰῶνος ἀνάπαυ[σιν λαμβάνω ἐν σιγῇ.] ταῦτα εἰποῦσα ἡ Μαριάμμη ἐσίγησεν [ὡς τοῦ σωτῆρος μέχρι] ὧδε εἰρηκότος. Ἀνδρέας λέγει· ἀδελ[φοί, τί ὑμῖν δοκεῖ περὶ] τῶν λαληθέντων; ἐγὼ μὲν γὰρ οὐ πισ[τεύω ταῦτα τὸν σωτῆρα] εἰρηκέναι· ἐδόκει γὰρ ἑτερογνωμο[νεῖν τῇ ἐκείνου ἐννοίᾳ ...]",
+      "has_lacunae": true,
+      "source_file": "02-gnostic/studies/gospel-of-mary-greek-fragments.md"
+    },
+    {
+      "id": "GR-GTHOM-POXY654-3",
+      "collection": "02-gnostic",
+      "work": "Gospel of Thomas (P.Oxy. 654)",
+      "ref": "1:3",
+      "manuscript": "P.Oxy. 654 lines 9–21 (3rd c. CE; Saying 3, parallel NHC II,2)",
+      "greek_edition": "Grenfell & Hunt (1904, PD)",
+      "greek": "λέγει Ἰησοῦς· ἐὰν οἱ ἕλκοντες ὑμᾶς [εἴπωσιν ὑμῖν· ἰδοὺ] ἡ βασιλεία ἐν οὐρανῷ, ὑμᾶς φθήσετ[αι τὰ πετεινὰ τοῦ οὐρανοῦ·] ἐὰν δ’ εἴπωσιν ὅτι ὑπὸ τὴν γῆν ἐστ[ιν, εἰσελεύσονται οἱ ἰχθύες] τῆς θαλάσσης προφθάνοντες ὑμᾶ[ς· καὶ ἡ βασιλεία τοῦ θεοῦ] ἐντὸς ὑμῶν ἐστιν κἀκτός· [ὃς ἂν ἑαυτὸν] γνῷ, ταύτην εὑρήσει·",
+      "has_lacunae": true,
+      "source_file": "02-gnostic/studies/gospel-of-thomas-oxy-fragments.md"
+    },
+    {
+      "id": "GR-GTHOM-POXY1-77B",
+      "collection": "02-gnostic",
+      "work": "Gospel of Thomas (P.Oxy. 1)",
+      "ref": "1:77",
+      "manuscript": "P.Oxy. 1 verso lines 23–30 (3rd c. CE; Saying 30/77b)",
+      "greek_edition": "Grenfell & Hunt (1897, PD)",
+      "greek": "ἔγειρον τὸν λίθο[ν κἀκεῖ] εὑρήσεις με, σχίσον τὸ ξύλον κἀγὼ [ἐκεῖ εἰμι.]",
+      "has_lacunae": true,
+      "source_file": "02-gnostic/studies/gospel-of-thomas-oxy-fragments.md"
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+{
+  "count": 21,
+  "concepts": [
+    {
+      "concept": "I AM",
+      "keywords": [
+        "I AM",
+        "ἐγώ εἰμι",
+        "אֶהְיֶה",
+        "Exodus 3:14",
+        "John 8:58"
+      ],
+      "collections": [
+        "01-biblical",
+        "03-hindu",
+        "12-new-thought",
+        "13-modern-metaphysics"
+      ],
+      "studies": [
+        "01-biblical/studies/psalm-82-6-and-john-10-34.md"
+      ]
+    },
+    {
+      "concept": "Know Thyself",
+      "keywords": [
+        "γνῶθι σαυτόν",
+        "Know Thyself",
+        "self-knowledge",
+        "ἑαυτὸν γνῷ"
+      ],
+      "collections": [
+        "10-greek-roman-philosophy",
+        "02-gnostic",
+        "06-hermetic"
+      ],
+      "studies": [
+        "10-greek-roman-philosophy/studies/gnothi-sauton-know-thyself.md",
+        "02-gnostic/studies/gospel-of-thomas-oxy-fragments.md",
+        "06-hermetic/studies/poimandres-greek-english-alignment.md"
+      ]
+    },
+    {
+      "concept": "gnosis",
+      "keywords": [
+        "γνῶσις",
+        "γνῶσιν",
+        "ἐπίγνωσις",
+        "דַּעַת",
+        "knowledge",
+        "γνῶναι"
+      ],
+      "collections": [
+        "01-biblical",
+        "02-gnostic",
+        "06-hermetic",
+        "10-greek-roman-philosophy"
+      ],
+      "studies": [
+        "01-biblical/studies/hosea-4-6-knowledge-parallel.md",
+        "02-gnostic/studies/gospel-of-mary-greek-fragments.md",
+        "06-hermetic/studies/poimandres-greek-english-alignment.md"
+      ]
+    },
+    {
+      "concept": "consciousness",
+      "keywords": [
+        "consciousness",
+        "νοῦς",
+        "mind",
+        "awareness",
+        "ψυχή"
+      ],
+      "collections": [
+        "03-hindu",
+        "04-buddhist",
+        "06-hermetic",
+        "10-greek-roman-philosophy",
+        "12-new-thought",
+        "13-modern-metaphysics"
+      ],
+      "studies": [
+        "06-hermetic/studies/poimandres-greek-english-alignment.md",
+        "10-greek-roman-philosophy/studies/gnothi-sauton-know-thyself.md"
+      ]
+    },
+    {
+      "concept": "divinity within",
+      "keywords": [
+        "Ye are gods",
+        "Θεοί ἐστε",
+        "Χριστὸς ἐν ὑμῖν",
+        "Atman",
+        "divinity within"
+      ],
+      "collections": [
+        "01-biblical",
+        "02-gnostic",
+        "03-hindu",
+        "06-hermetic",
+        "10-greek-roman-philosophy"
+      ],
+      "studies": [
+        "01-biblical/studies/psalm-82-6-and-john-10-34.md",
+        "01-biblical/studies/old-and-new-self-adam-christ-within.md"
+      ]
+    },
+    {
+      "concept": "self-love",
+      "keywords": [
+        "self-love",
+        "fountain of good",
+        "ἔνδον βλέπε",
+        "love thy neighbour as thyself"
+      ],
+      "collections": [
+        "01-biblical",
+        "10-greek-roman-philosophy",
+        "12-new-thought",
+        "13-modern-metaphysics"
+      ],
+      "studies": [
+        "10-greek-roman-philosophy/studies/marcus-aurelius-meditations-greek-english.md"
+      ]
+    },
+    {
+      "concept": "sovereignty",
+      "keywords": [
+        "ἐφ’ ἡμῖν",
+        "in our control",
+        "sovereignty",
+        "inner freedom"
+      ],
+      "collections": [
+        "10-greek-roman-philosophy",
+        "05-taoist-chinese",
+        "12-new-thought"
+      ],
+      "studies": [
+        "10-greek-roman-philosophy/studies/epictetus-enchiridion-greek-english.md"
+      ]
+    },
+    {
+      "concept": "nonduality",
+      "keywords": [
+        "nonduality",
+        "Advaita",
+        "the One",
+        "φυγὴ μόνου πρὸς μόνον",
+        "Tao"
+      ],
+      "collections": [
+        "03-hindu",
+        "04-buddhist",
+        "05-taoist-chinese",
+        "10-greek-roman-philosophy",
+        "13-modern-metaphysics"
+      ],
+      "studies": [
+        "10-greek-roman-philosophy/studies/plotinus-enneads-greek-english.md",
+        "05-taoist-chinese/studies/tao-te-ching-ch1-wanwu.md"
+      ]
+    },
+    {
+      "concept": "creation",
+      "keywords": [
+        "creation",
+        "Genesis 1:1",
+        "Mother of all things",
+        "萬物",
+        "Enuma Elish"
+      ],
+      "collections": [
+        "01-biblical",
+        "05-taoist-chinese",
+        "06-hermetic",
+        "08-mesopotamian",
+        "09-jewish-mysticism"
+      ],
+      "studies": [
+        "05-taoist-chinese/studies/tao-te-ching-ch1-wanwu.md"
+      ]
+    },
+    {
+      "concept": "desire",
+      "keywords": [
+        "desire",
+        "ὄρεξις",
+        "tanha",
+        "kama"
+      ],
+      "collections": [
+        "03-hindu",
+        "04-buddhist",
+        "05-taoist-chinese",
+        "10-greek-roman-philosophy",
+        "12-new-thought"
+      ],
+      "studies": [
+        "10-greek-roman-philosophy/studies/epictetus-enchiridion-greek-english.md"
+      ]
+    },
+    {
+      "concept": "allowing",
+      "keywords": [
+        "allowing",
+        "wu wei",
+        "non-resistance",
+        "letting be"
+      ],
+      "collections": [
+        "05-taoist-chinese",
+        "10-greek-roman-philosophy",
+        "13-modern-metaphysics"
+      ],
+      "studies": [
+        "05-taoist-chinese/studies/tao-te-ching-ch1-wanwu.md"
+      ]
+    },
+    {
+      "concept": "attachment",
+      "keywords": [
+        "attachment",
+        "non-attachment",
+        "vairagya",
+        "ἔκκλισις"
+      ],
+      "collections": [
+        "03-hindu",
+        "04-buddhist",
+        "10-greek-roman-philosophy"
+      ],
+      "studies": [
+        "10-greek-roman-philosophy/studies/epictetus-enchiridion-greek-english.md"
+      ]
+    },
+    {
+      "concept": "presence",
+      "keywords": [
+        "presence",
+        "stillness",
+        "silence",
+        "ἀνάπαυσις",
+        "retreat into soul"
+      ],
+      "collections": [
+        "02-gnostic",
+        "04-buddhist",
+        "05-taoist-chinese",
+        "10-greek-roman-philosophy",
+        "13-modern-metaphysics"
+      ],
+      "studies": [
+        "10-greek-roman-philosophy/studies/marcus-aurelius-meditations-greek-english.md",
+        "02-gnostic/studies/gospel-of-mary-greek-fragments.md"
+      ]
+    },
+    {
+      "concept": "the observer",
+      "keywords": [
+        "the observer",
+        "witness",
+        "sakshi",
+        "δόγματα",
+        "self-examination"
+      ],
+      "collections": [
+        "03-hindu",
+        "10-greek-roman-philosophy",
+        "13-modern-metaphysics"
+      ],
+      "studies": [
+        "10-greek-roman-philosophy/studies/epictetus-enchiridion-greek-english.md",
+        "10-greek-roman-philosophy/studies/pythagorean-golden-verses-greek-english.md"
+      ]
+    },
+    {
+      "concept": "emptiness",
+      "keywords": [
+        "emptiness",
+        "śūnyatā",
+        "all laws",
+        "all existences",
+        "Heart Sutra"
+      ],
+      "collections": [
+        "04-buddhist",
+        "05-taoist-chinese"
+      ],
+      "studies": [
+        "04-buddhist/studies/threefold-lotus-sutra-all-laws-note.md"
+      ]
+    },
+    {
+      "concept": "enlightenment",
+      "keywords": [
+        "enlightenment",
+        "bodhi",
+        "awakening",
+        "light"
+      ],
+      "collections": [
+        "03-hindu",
+        "04-buddhist",
+        "06-hermetic"
+      ],
+      "studies": [
+        "04-buddhist/studies/threefold-lotus-sutra-all-laws-note.md",
+        "06-hermetic/studies/poimandres-greek-english-alignment.md"
+      ]
+    },
+    {
+      "concept": "realization",
+      "keywords": [
+        "realization",
+        "moksha",
+        "self-realization",
+        "ἀναγνωρισάτω"
+      ],
+      "collections": [
+        "03-hindu",
+        "06-hermetic",
+        "10-greek-roman-philosophy",
+        "13-modern-metaphysics"
+      ],
+      "studies": [
+        "06-hermetic/studies/poimandres-greek-english-alignment.md",
+        "10-greek-roman-philosophy/studies/plotinus-enneads-greek-english.md"
+      ]
+    },
+    {
+      "concept": "divine feminine and masculine",
+      "keywords": [
+        "divine feminine",
+        "divine masculine",
+        "Mariamme",
+        "Sophia",
+        "Yin Yang",
+        "Gender"
+      ],
+      "collections": [
+        "02-gnostic",
+        "05-taoist-chinese",
+        "06-hermetic",
+        "09-jewish-mysticism"
+      ],
+      "studies": [
+        "02-gnostic/studies/gospel-of-mary-greek-fragments.md"
+      ]
+    },
+    {
+      "concept": "As Above So Below",
+      "keywords": [
+        "As Above So Below",
+        "Quod est inferius",
+        "Correspondence",
+        "Kybalion"
+      ],
+      "collections": [
+        "06-hermetic",
+        "11-esoteric-occult"
+      ],
+      "studies": [
+        "06-hermetic/studies/emerald-tablet-vs-doreal.md"
+      ]
+    },
+    {
+      "concept": "the Kingdom Within",
+      "keywords": [
+        "Kingdom Within",
+        "ἐντὸς ὑμῶν",
+        "Luke 17:21",
+        "Thomas Saying 3"
+      ],
+      "collections": [
+        "01-biblical",
+        "02-gnostic",
+        "10-greek-roman-philosophy",
+        "12-new-thought"
+      ],
+      "studies": [
+        "02-gnostic/studies/gospel-of-thomas-oxy-fragments.md",
+        "01-biblical/studies/old-and-new-self-adam-christ-within.md"
+      ]
+    },
+    {
+      "concept": "the All",
+      "keywords": [
+        "the All",
+        "all things",
+        "ten thousand things",
+        "萬物",
+        "all laws",
+        "all existences",
+        "THE ALL"
+      ],
+      "collections": [
+        "04-buddhist",
+        "05-taoist-chinese",
+        "06-hermetic",
+        "10-greek-roman-philosophy"
+      ],
+      "studies": [
+        "05-taoist-chinese/studies/tao-te-ching-ch1-wanwu.md",
+        "04-buddhist/studies/threefold-lotus-sutra-all-laws-note.md",
+        "06-hermetic/studies/emerald-tablet-vs-doreal.md"
+      ]
+    }
+  ]
+}
