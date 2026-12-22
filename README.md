@@ -71,6 +71,7 @@ Core operating principles:
   - Public GitHub repository, Hugging Face dataset, browser GUI, TTS, MCP, and ChatGPT integration
 
 ## License Notes for Included Third-Party Texts
+- **Repository license:** The original Katholikà Archeîa wiki framework, documentation, and tools are released under the MIT License (see `LICENSE`). The imported historical and translated texts remain in the public domain, or under the upstream license stated for each edition below, and the MIT License does not change their status.
 - **UXLC 2.6 Hebrew Masoretic Text** (`01-biblical/saved/hebrew-uxlc/`): *Unicode/XML Leningrad Codex, UXLC 2.6 (27.7), Tanach.us Inc., West Redding, CT, USA, Oct 2026.* Unrestricted viewing and copying with citation appreciated (see `License.html`). Not labeled as the WLC itself per Tanach.us request.
 - **Swete's Greek Septuagint** (`01-biblical/saved/septuagint-swete/`): Printed Greek text (1909–1930) is public domain; the digital word list and versification compilation (Pasquale Amicarelli / Eliran Wong, `LXX-Swete-1930`) is licensed under **GNU GPL v3.0** (see `LICENSE-GPL-3.0.txt`).
 - **Textus Receptus Greek New Testament** (`01-biblical/saved/greek-nt-tr/`): Stephanus 1550 and Scrivener 1894 transcriptions by Dr. Maurice A. Robinson, released into the **Public Domain** (see upstream READMEs).
