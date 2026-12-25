@@ -83,3 +83,5 @@ Core operating principles:
 - **The Kybalion** (`06-hermetic/saved/the-kybalion-pg14209.txt`): Project Gutenberg #14209, **Public Domain**.
 - **`tools/Koren-Torah-Check.py`**: Original script released under **CC0 1.0**; no third-party Koren text bundled.
 - **KA original notes, studies, and Python tools**: Released for open research and personal study; respect all upstream third-party copyrights on linked-only works.
+
+**Disclaimer:** For informational, educational, research purposes only. Do your own research. Provided as-is, no warranty, the author accepts no responsibility for any losses, damages, injury caused.
